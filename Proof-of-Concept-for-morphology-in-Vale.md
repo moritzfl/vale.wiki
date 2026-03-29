@@ -39,7 +39,7 @@ Put dictionaries in one of these locations:
 
 ### Where to get dictionaries
 
-- LibreOffice dictionaries: `https://github.com/LibreOffice/dictionaries`
+- LibreOffice dictionaries: https://github.com/LibreOffice/dictionaries
 
 ### UTF-8 requirement
 
