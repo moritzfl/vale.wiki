@@ -148,7 +148,7 @@ Does not match: `MyProduct window`, `MyProduct windows`
   - relative to current working directory
 - `dictionaries` is explicit; it does not autoload every file in `dicpath`.
 
-## Internals (short)
+## Internals
 
 `substitution` and `existence` use shared morphology expansion logic:
 
