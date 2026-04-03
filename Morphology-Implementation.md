@@ -70,7 +70,7 @@ maps:
 - Fall back to normalized lineage identity (`LineageKey`) when unambiguous.
 - Fall back to the base replacement part if no safe inflected mapping exists.
 
-This preserves grammatical agreement (for example `optimized` -> `streamlined`) without guessing when derivations are ambiguous.
+This preserves grammatical agreement (for example `optimized` ⇾ `streamlined`) without guessing when derivations are ambiguous.
 
 ## Tradeoffs and boundaries
 
