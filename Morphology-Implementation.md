@@ -1,8 +1,7 @@
 # Morphology Expansion Design for `existence` and `substitution`
 
 
-The goal is to improve linguistic coverage through morphology without changing default 
-rule behavior.
+The goal is to improve linguistic coverage through morphology without changing default rule behavior.
 
 ## High-level flow
 
@@ -50,11 +49,9 @@ search paths, append/default flags, and dictionary names.
 - Literal alternations (for example `setting|option`) expand option-by-option.
 - Full regex is not rewritten automatically.
 
-For intentional regex expansion, authors can mark a named group with prefix
-`morph_`, for example `(?<morph_term>setting|option)`.
+For intentional regex expansion, authors can mark a named group with prefix `morph_`, for example `(?<morph_term>setting|option)`.
 
-This avoids accidental semantic changes in complex regex while still giving an
-explicit escape hatch for targeted morphology expansion.
+This avoids accidental semantic changes in complex regex while still giving an explicit escape hatch for targeted morphology expansion.
 
 ### 5) Phrase handling preserves separators and template semantics
 
@@ -73,8 +70,7 @@ maps:
 - Fall back to normalized lineage identity (`LineageKey`) when unambiguous.
 - Fall back to the base replacement part if no safe inflected mapping exists.
 
-This preserves grammatical agreement (for example `optimized` -> `streamlined`)
-without guessing when derivations are ambiguous.
+This preserves grammatical agreement (for example `optimized` -> `streamlined`) without guessing when derivations are ambiguous.
 
 ## Tradeoffs and boundaries
 
