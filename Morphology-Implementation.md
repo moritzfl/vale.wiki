@@ -1,7 +1,7 @@
 # Morphology Expansion Design for `existence` and `substitution`
 
 
-The goal is to improve linguistic coverage through morphology without changing default rule behavior.
+The goal is to improve linguistic coverage through morphology without changing default rule behavior. Some performance trade-offs during setup for spelling are expected and accepted, but runtime performance should not degrade.
 
 ## High-level flow
 
