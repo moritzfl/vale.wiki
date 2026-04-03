@@ -86,4 +86,4 @@ This is where I'd appreciate some more insight from others that are more experie
 - Spellchecking *runtime performance is essentially unchanged* for English and German after setup
 - *Setup cost for spellchecking is increased* but needs to be further inspected. It does not seem to be increased by a lot. However, the setup cost hugely depends on the dictionary that is used - morphology rich dictionaries have higher setup cost.
 - morphology-enabled substitutions are significantly slower to set up (this is expected)
-- Overall tradeoff: higher setup time and memory for added morphology support, without significantly impacting performance of other areas in runtime performance after setup.
+- Overall tradeoff: higher setup time and memory for added morphology support, without significantly impacting performance of other areas in performance after setup.
