@@ -83,8 +83,8 @@ This preserves grammatical agreement (for example `optimized` ⇾ `streamlined`)
 
 This is where I'd appreciate some more insight from others that are more experienced in performance testing Go. I did a couple of superficial tests. I am guessing, a more structured approach from someone more experienced in performance measurement for go would be beneficial but for now, here it is:
 
-- Spellchecking **runtime is essentially unchanged** for English, but it depends on the actual dictionary (more morphology is more expensive, German is roughly 15%-20% slower, and it was far more expensive than English before aswell)
-- Setup cost for Spellchecking needs to be checked. I would argue that it must be higher and consumes more RAM, even if I optimized spellchecking so that it does not process all morphology features that are needed for substitution
+- Spellchecking **runtime is essentially unchanged** for English and German after setup
+- Setup cost for spellchecking needs to be checked. With execution of the binary on large test data, performance is close enough that I have to assume that most performance cost is in the setup. For smaller datasets, I see differences that are beyond the scope of potential measurement errors (this hints at a more expensive setup).
 - Plain substitutions show no meaningful regression in performance (this is as expected)
 - morphology-enabled substitutions are significantly slower to set up (this is expected)
 - Overall tradeoff: higher setup time and memory for added morphology support, without significantly impacting performance of other areas in runtime performance after setup.
